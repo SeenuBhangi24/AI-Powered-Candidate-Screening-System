@@ -1,0 +1,1082 @@
+[
+  {
+    "session_id": "cf261748-00fe-4701-b97e-2c700fbaf312",
+    "candidate": {
+      "name": "Sriniv As B",
+      "email": "srinivasbhangi24@gmail.com",
+      "phone": "+91-8310613316",
+      "skills": [
+        "Java",
+        "Python",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "REST APIs",
+        "MySQL",
+        "MongoDB",
+        "Data Structures and Algorithms",
+        "Operating Systems",
+        "Object-Oriented Programming"
+      ],
+      "primary_stack": "React & Python",
+      "experience_level": "Entry-level",
+      "domain_exposure": [
+        "Web Development",
+        "Software Development"
+      ],
+      "resume_path": "backend_uploads\\59fa3b74-0c1c-42b9-aaaf-cd30b60df45d.pdf",
+      "_id": "b2731d79-68a4-468b-95da-2bc55f21f998",
+      "created_at": "2026-06-25T09:12:14.359904"
+    },
+    "target_role": "backend",
+    "summary": {
+      "overall_score": 90,
+      "readiness_level": "Ready",
+      "strengths": [
+        "Strong understanding of SOLID design principles",
+        "Ability to apply design principles to real-world scenarios",
+        "Good problem-solving skills"
+      ],
+      "weaknesses": [
+        "Lack of detailed code examples in some answers",
+        "Need for more explicit mentions of related concepts (e.g., object-oriented programming, inheritance)"
+      ],
+      "confidence_level": 85,
+      "skills_analysis": [
+        {
+          "skill": "System Design",
+          "rating": 85
+        },
+        {
+          "skill": "Software Engineering Principles",
+          "rating": 90
+        },
+        {
+          "skill": "Database Systems",
+          "rating": 80
+        }
+      ],
+      "learning_recommendations": [
+        "Read Chapter 3 of 'Clean Architecture' by Robert C. Martin to improve understanding of object-oriented programming principles",
+        "Study the 'Head First Design Patterns' book to deepen knowledge of design patterns and principles",
+        "Review the CAP theorem and its trade-offs in distributed systems to better understand consistency, availability, and partition tolerance"
+      ],
+      "topic_coverage": [
+        {
+          "topic": "Design Principles",
+          "covered": false
+        },
+        {
+          "topic": "Object-Oriented Programming",
+          "covered": false
+        },
+        {
+          "topic": "SOLID Design Principles and Inheritance",
+          "covered": true
+        },
+        {
+          "topic": "Database Transaction Management and SOLID Principles",
+          "covered": false
+        },
+        {
+          "topic": "Distributed Database Systems and Replication",
+          "covered": false
+        }
+      ],
+      "timeline": [
+        {
+          "event": "Question 1 Answered",
+          "time_elapsed_sec": 319,
+          "score": 9
+        },
+        {
+          "event": "Question 2 Answered",
+          "time_elapsed_sec": 379,
+          "score": 9
+        },
+        {
+          "event": "Question 3 Answered",
+          "time_elapsed_sec": 447,
+          "score": 9
+        },
+        {
+          "event": "Question 4 Answered",
+          "time_elapsed_sec": 519,
+          "score": 9
+        },
+        {
+          "event": "Question 5 Answered",
+          "time_elapsed_sec": 608,
+          "score": 9
+        }
+      ]
+    },
+    "transcript": [
+      {
+        "question": "How does the Single Responsibility Principle (SRP) guide software organization in the context of a backend application, and provide an example of how it can be applied to a Java class?",
+        "answer": "The Single Responsibility Principle (SRP) states that a class or module should have only one reason to change. In a backend application, SRP guides software organization by separating concerns like business logic, database persistence, and presentation. For example, instead of having a UserService class that handles database query, validates emails, and sends verification notifications, we should separate these responsibilities. We can create a UserRepository for data access, a UserValidationService for business rules, and a NotificationService for email delivery. The UserService will then coordinate these separate classes to register a user. This keeps the class focused, easier to test, and resilient to change.",
+        "score": 9,
+        "feedback": "The response accurately explains the Single Responsibility Principle and provides a clear example of its application in a Java class, but could benefit from a brief mention of its relation to object-oriented programming principles",
+        "metadata": {
+          "topic": "Design Principles",
+          "difficulty_level": "Easy",
+          "expected_concepts": [
+            "Single Responsibility Principle",
+            "Software Organization",
+            "Object-Oriented Programming"
+          ],
+          "retrieved_source_chunk": "Book: Designing Data-Intensive Applications\nAuthor: Martin Kleppmann\nReference Textbook for Candidate Technical Interviews",
+          "similarity_score": 0.07698798179626465,
+          "reference_book": "Designing_Data_Intensive_Applications.pdf",
+          "chapter": "Unknown",
+          "page_number": 1
+        }
+      },
+      {
+        "question": "Explain how the Open-Closed Principle (OCP) can be applied to a backend application to ensure that software artifacts are open for extension but closed for modification, providing an example of how this principle can be implemented in a Java class using inheritance or interfaces.",
+        "answer": "The Open-Closed Principle (OCP) states that software entities should be open for extension but closed for modification. In backend development, this allows adding new features or behaviors without modifying existing, tested code, minimizing the risk of regressions. To implement OCP in Java, we use interfaces or abstract classes. For instance, if we have a payment processing module, instead of using if-else statements for payment methods, we define a PaymentProcessor interface with a process() method. We then implement this interface in separate classes like CreditCardProcessor and PayPalProcessor. When adding a new payment method, say ApplePay, we simply write a new ApplePayProcessor class implementing the interface. The main client code remains completely unmodified, adhering to OCP.",
+        "score": 9,
+        "feedback": "The response accurately explains the Open-Closed Principle and provides a clear example of its implementation in Java using interfaces, demonstrating polymorphism. However, it could be improved by explicitly mentioning inheritance as an alternative approach and providing more details on how this principle contributes to the overall maintainability and scalability of the software.",
+        "metadata": {
+          "topic": "Object-Oriented Programming",
+          "difficulty_level": "Medium",
+          "expected_concepts": [
+            "Open-Closed Principle",
+            "Inheritance",
+            "Interfaces",
+            "Polymorphism"
+          ],
+          "retrieved_source_chunk": "Chapter 1 Design Principles\nClean Architecture - Robert C. Martin\nThe SOLID design principles guide software organization. Single Responsibility\nPrinciple (SRP) states a module should have one, and only one, reason to change.\nOpen-Closed Principle (OCP) states software artifacts should be open for\nextension but closed for modification. Liskov Substitution Principle (LSP)\nrequires subclasses to be substitutable for their superclasses. Interface\nSegregation Principle (ISP) advises against forcing clients to depend on\ninterfaces they do not use. Dependency Inversion Principle (DIP) dictates that\nhigh-level policies should not depend on low-level details.",
+          "similarity_score": 0.2782091498374939,
+          "reference_book": "Clean_Architecture.pdf",
+          "chapter": "Chapter 1 Design Principles",
+          "page_number": 2
+        }
+      },
+      {
+        "question": "Explain how the Liskov Substitution Principle (LSP) can be applied to a backend application using inheritance, and provide an example of how this principle can be implemented in a Java class to ensure that subclasses are substitutable for their superclasses, considering the context of database transactions and storage engines.",
+        "answer": "The Liskov Substitution Principle (LSP) states that subclasses should be substitutable for their superclasses without affecting the correctness of the program. In the context of database transactions and storage engines, if we have a base class DatabaseTransaction, subclasses like RelationalTransaction and DocumentTransaction must respect the superclass contracts. For example, if the base class defines a commit() method, a subclass must not throw UnsupportedOperationException or bypass ACID properties guaranteed by the contract. In Java, we define a superclass StorageEngine with a save(Record r) method. Subclasses BTreeStorageEngine and LSMTreeStorageEngine must both implement save(Record r) to conform to the contract, ensuring that the main application can transparently swap storage engines without breaking correctness.",
+        "score": 9,
+        "feedback": "The response accurately explains the Liskov Substitution Principle and provides a relevant example in the context of database transactions and storage engines. However, it could be improved with more detailed code examples and a deeper discussion on the implications of LSP in ensuring substitutability and maintaining ACID properties.",
+        "metadata": {
+          "topic": "SOLID Design Principles and Inheritance",
+          "difficulty_level": "Medium",
+          "expected_concepts": [
+            "Liskov Substitution Principle",
+            "Inheritance",
+            "Substitutability",
+            "Database Transactions",
+            "Storage Engines"
+          ],
+          "retrieved_source_chunk": "Chapter 1 Design Principles\nClean Architecture - Robert C. Martin\nThe SOLID design principles guide software organization. Single Responsibility\nPrinciple (SRP) states a module should have one, and only one, reason to change.\nOpen-Closed Principle (OCP) states software artifacts should be open for\nextension but closed for modification. Liskov Substitution Principle (LSP)\nrequires subclasses to be substitutable for their superclasses. Interface\nSegregation Principle (ISP) advises against forcing clients to depend on\ninterfaces they do not use. Dependency Inversion Principle (DIP) dictates that\nhigh-level policies should not depend on low-level details.",
+          "similarity_score": 0.20648902654647827,
+          "reference_book": "Clean_Architecture.pdf",
+          "chapter": "Chapter 1 Design Principles",
+          "page_number": 2
+        }
+      },
+      {
+        "question": "Design a database transaction manager that utilizes the Open-Closed Principle (OCP) and Dependency Inversion Principle (DIP) to handle different isolation levels, such as Read Committed and Serializable, and storage engines like LSM-Trees and B-Trees, ensuring that the addition of new isolation levels or storage engines does not require modifying the existing codebase.",
+        "answer": "To design a transaction manager using OCP and DIP, we define abstractions for both the storage engines and isolation level handlers. According to DIP, the high-level TransactionManager depends on these abstractions rather than concrete classes. We define a StorageEngine interface (with methods like read, write) and an IsolationHandler interface (with method execute). The TransactionManager is instantiated by injecting these interfaces: public TransactionManager(StorageEngine engine, IsolationHandler isolation). For OCP, if we want to add a new storage engine (e.g., LSMTreeStorageEngine or BTreeStorageEngine), we implement the StorageEngine interface. To add a new isolation level (e.g., ReadCommittedHandler or SerializableHandler), we implement the IsolationHandler interface. The core TransactionManager class is closed for modification but open to extension.",
+        "score": 9,
+        "feedback": "The response is well-structured and correctly applies the Open-Closed Principle and Dependency Inversion Principle to design a database transaction manager, but could benefit from a more detailed explanation of how the SOLID design principles are utilized and how the different isolation levels and storage engines are implemented.",
+        "metadata": {
+          "topic": "Database Transaction Management and SOLID Principles",
+          "difficulty_level": "Hard",
+          "expected_concepts": [
+            "Open-Closed Principle",
+            "Dependency Inversion Principle",
+            "Isolation Levels",
+            "Storage Engines",
+            "SOLID Design Principles"
+          ],
+          "retrieved_source_chunk": "Book: Designing Data-Intensive Applications\nAuthor: Martin Kleppmann\nReference Textbook for Candidate Technical Interviews",
+          "similarity_score": 0.18050354719161987,
+          "reference_book": "Designing_Data_Intensive_Applications.pdf",
+          "chapter": "Unknown",
+          "page_number": 1
+        }
+      },
+      {
+        "question": "Design a distributed database system that utilizes the SOLID design principles, specifically the Single Responsibility Principle (SRP) and the Interface Segregation Principle (ISP), to manage the replication of data across multiple nodes, ensuring that the system can handle both single-leader and multi-leader replication scenarios, and provide a detailed implementation of the conflict resolution mechanism for multi-leader replication, considering the trade-offs between consistency, availability, and partition tolerance",
+        "answer": "To design a distributed replication system, we apply SOLID principles. For SRP, we separate responsibilities into dedicated classes: a Replicator handles network logs propagation, a WriteLog manages local persistence, and a ConflictResolver handles diverging states. For ISP, we define small interfaces instead of a fat one. We define LeaderNode (for handling writes and log pushes), FollowerNode (for pulling/applying logs), and MultiLeaderNode. Client nodes only depend on the minimum interfaces required. For conflict resolution in multi-leader scenarios, we use a ConflictResolver interface. A concrete implementation like VectorClockResolver tracks causality and concurrent updates, while LWWResolver (Last-Write-Wins) uses timestamp ordering. This design enables eventual consistency, favoring availability over immediate consistency, in line with CAP trade-offs.",
+        "score": 9,
+        "feedback": "The response is well-structured and covers most of the expected concepts, including SOLID principles, single-leader and multi-leader replication, and conflict resolution mechanisms. However, it could benefit from a more detailed explanation of the CAP theorem trade-offs and how they relate to the design choices made in the system.",
+        "metadata": {
+          "topic": "Distributed Database Systems and Replication",
+          "difficulty_level": "Hard",
+          "expected_concepts": [
+            "SOLID Design Principles",
+            "Single Responsibility Principle",
+            "Interface Segregation Principle",
+            "Single-Leader Replication",
+            "Multi-Leader Replication",
+            "Conflict Resolution",
+            "CAP Theorem"
+          ],
+          "retrieved_source_chunk": "Chapter 7 Transactions\nDesigning Data-Intensive Applications - Martin Kleppmann\nTransactions group database operations to guarantee ACID properties: Atomicity,\nConsistency, Isolation, and Durability. Isolation levels prevent concurrency\nanomalies. Read Committed prevents dirty reads and dirty writes. Repeatable Read\n(often implemented via Snapshot Isolation) prevents non-repeatable reads (read\nskew). Serializable isolation guarantees that concurrent execution yields the\nsame result as running transactions sequentially. It can be implemented using\nTwo-Phase Locking (2PL) or Serializable Snapshot Isolation (SSI).",
+          "similarity_score": 0.6451408863067627,
+          "reference_book": "Designing_Data_Intensive_Applications.pdf",
+          "chapter": "Chapter 7 Transactions",
+          "page_number": 3
+        }
+      }
+    ],
+    "created_at": "2026-06-25T09:22:30.768377",
+    "_id": "f2a96047-2037-455c-a049-9d495572942b"
+  },
+  {
+    "session_id": "08356230-45eb-4952-8cab-2f19664b9552",
+    "candidate": {
+      "name": "Sriniv As B",
+      "email": "srinivasbhangi24@gmail.com",
+      "phone": "+91-8310613316",
+      "skills": [
+        "Java",
+        "Python",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "REST APIs",
+        "MySQL",
+        "MongoDB",
+        "Data Structures and Algorithms",
+        "Operating Systems",
+        "Object-Oriented Programming"
+      ],
+      "primary_stack": "React & Python",
+      "experience_level": "Entry-level",
+      "domain_exposure": [
+        "Web Development",
+        "Software Development"
+      ],
+      "resume_path": "backend_uploads\\bccbe986-d7bc-40f1-9565-988ee075d6c5.pdf",
+      "_id": "26891ac7-dafb-4cf6-9bf8-8c878d81a8ef",
+      "created_at": "2026-06-25T10:37:45.661313"
+    },
+    "target_role": "full_stack",
+    "summary": {
+      "overall_score": 16,
+      "readiness_level": "Not Ready",
+      "strengths": [
+        "Basic understanding of React hooks",
+        "Familiarity with useState",
+        "Some knowledge of useContext"
+      ],
+      "weaknesses": [
+        "Lack of understanding of global state management with Redux",
+        "Inability to clearly explain differences between useState and useContext"
+      ],
+      "confidence_level": 50,
+      "skills_analysis": [
+        {
+          "skill": "State Management",
+          "rating": 20
+        },
+        {
+          "skill": "React Hooks",
+          "rating": 40
+        },
+        {
+          "skill": "System Design",
+          "rating": 10
+        }
+      ],
+      "learning_recommendations": [
+        "Read the official React documentation on state management and hooks",
+        "Study the differences between useState, useContext, and Redux",
+        "Practice building single-page applications with React and Redux"
+      ],
+      "topic_coverage": [
+        {
+          "topic": "Frontend State Management",
+          "covered": false
+        }
+      ],
+      "timeline": [
+        {
+          "event": "Question 1 Answered",
+          "time_elapsed_sec": 41,
+          "score": 2
+        },
+        {
+          "event": "Question 2 Answered",
+          "time_elapsed_sec": 192,
+          "score": 6
+        },
+        {
+          "event": "Question 3 Answered",
+          "time_elapsed_sec": 210,
+          "score": 0
+        },
+        {
+          "event": "Question 4 Answered",
+          "time_elapsed_sec": 232,
+          "score": 0
+        },
+        {
+          "event": "Question 5 Answered",
+          "time_elapsed_sec": 245,
+          "score": 0
+        }
+      ]
+    },
+    "transcript": [
+      {
+        "question": "What is the primary difference between using React's useState and a global state library like Redux for state management in a single-page application?",
+        "answer": "Single page application loads the single page and updates the content dynamically,",
+        "score": 2,
+        "feedback": "The response does not address the question about the difference between React's useState and a global state library like Redux for state management.",
+        "metadata": {
+          "topic": "Frontend State Management",
+          "difficulty_level": "Easy",
+          "expected_concepts": [
+            "useState",
+            "useContext",
+            "Redux",
+            "global state management"
+          ],
+          "retrieved_source_chunk": "Book: Full Stack Web Development Patterns\nAuthor: Architectural Designs\nReference Textbook for Candidate Technical Interviews",
+          "similarity_score": 0.31273800134658813,
+          "reference_book": "Full_Stack_Web_Development.pdf",
+          "chapter": "Unknown",
+          "page_number": 1
+        }
+      },
+      {
+        "question": "Describe the main difference between using React's useState for component-level state management and useContext for local state distribution in a single-page application.",
+        "answer": "useState is react hook used for creating a state variable which updates content dynamically and it returns two things one is updater function and other is state variable,useContext is react hook and which will be executed in three states with non dependecy array ,dependency array and empty.",
+        "score": 6,
+        "feedback": "Your response is partially correct but lacks clarity and detail on the main difference between useState and useContext for state management in a single-page application",
+        "metadata": {
+          "topic": "Frontend State Management",
+          "difficulty_level": "Easy",
+          "expected_concepts": [
+            "useState",
+            "useContext",
+            "component-level state",
+            "local state distribution"
+          ],
+          "retrieved_source_chunk": "Chapter 2 Frontend State Management\nFull Stack Web Development Patterns - Architectural Designs\nState management is crucial for single-page applications. React uses\ncomponent-level state (useState) and context (useContext) for local state\ndistribution. Global state libraries like Redux or Zustand manage application\nstate in a centralized store. Server state libraries like React Query handle\ncaching, synchronizing, and updating server state in the UI, reducing\nboilerplate and improving performance.",
+          "similarity_score": 0.7764425277709961,
+          "reference_book": "Full_Stack_Web_Development.pdf",
+          "chapter": "Chapter 2 Frontend State Management",
+          "page_number": 3
+        }
+      },
+      {
+        "question": "Can you explain how component-level state management with useState differs from application-wide state management using a global state library like Redux in a single-page application?",
+        "answer": "jhgj",
+        "score": 0,
+        "feedback": "The response does not address the question and lacks any relevant information regarding component-level state management with useState and global state management using Redux.",
+        "metadata": {
+          "topic": "Frontend State Management",
+          "difficulty_level": "Easy",
+          "expected_concepts": [
+            "component-level state",
+            "global state management",
+            "useState",
+            "Redux"
+          ],
+          "retrieved_source_chunk": "Chapter 2 Frontend State Management\nFull Stack Web Development Patterns - Architectural Designs\nState management is crucial for single-page applications. React uses\ncomponent-level state (useState) and context (useContext) for local state\ndistribution. Global state libraries like Redux or Zustand manage application\nstate in a centralized store. Server state libraries like React Query handle\ncaching, synchronizing, and updating server state in the UI, reducing\nboilerplate and improving performance.",
+          "similarity_score": 0.6700763702392578,
+          "reference_book": "Full_Stack_Web_Development.pdf",
+          "chapter": "Chapter 2 Frontend State Management",
+          "page_number": 3
+        }
+      },
+      {
+        "question": "What is the primary purpose of the useState hook in React, and how does it differ from other state management approaches?",
+        "answer": "sdsd",
+        "score": 0,
+        "feedback": "The response does not address the question and lacks any relevant information about the useState hook or state management approaches in React.",
+        "metadata": {
+          "topic": "Frontend State Management",
+          "difficulty_level": "Easy",
+          "expected_concepts": [
+            "useState",
+            "component-level state",
+            "local state distribution"
+          ],
+          "retrieved_source_chunk": "Chapter 2 Frontend State Management\nFull Stack Web Development Patterns - Architectural Designs\nState management is crucial for single-page applications. React uses\ncomponent-level state (useState) and context (useContext) for local state\ndistribution. Global state libraries like Redux or Zustand manage application\nstate in a centralized store. Server state libraries like React Query handle\ncaching, synchronizing, and updating server state in the UI, reducing\nboilerplate and improving performance.",
+          "similarity_score": 0.7616884708404541,
+          "reference_book": "Full_Stack_Web_Development.pdf",
+          "chapter": "Chapter 2 Frontend State Management",
+          "page_number": 3
+        }
+      },
+      {
+        "question": "What are the key differences between using component-level state with useState and managing state with a global state library like Redux in a React application?",
+        "answer": "fgdgd",
+        "score": 0,
+        "feedback": "The response does not address the question and lacks any relevant information regarding the differences between using component-level state with useState and managing state with a global state library like Redux.",
+        "metadata": {
+          "topic": "Frontend State Management",
+          "difficulty_level": "Easy",
+          "expected_concepts": [
+            "useState",
+            "component-level state",
+            "global state libraries",
+            "Redux"
+          ],
+          "retrieved_source_chunk": "Chapter 2 Frontend State Management\nFull Stack Web Development Patterns - Architectural Designs\nState management is crucial for single-page applications. React uses\ncomponent-level state (useState) and context (useContext) for local state\ndistribution. Global state libraries like Redux or Zustand manage application\nstate in a centralized store. Server state libraries like React Query handle\ncaching, synchronizing, and updating server state in the UI, reducing\nboilerplate and improving performance.",
+          "similarity_score": 0.7391908168792725,
+          "reference_book": "Full_Stack_Web_Development.pdf",
+          "chapter": "Chapter 2 Frontend State Management",
+          "page_number": 3
+        }
+      }
+    ],
+    "created_at": "2026-06-25T10:41:57.741507",
+    "_id": "a807ca6a-025a-46ea-8495-b7b4f566a736"
+  },
+  {
+    "session_id": "08c150e9-133b-4c50-a11a-9934fafc56f1",
+    "candidate": {
+      "name": "Sriniv As B",
+      "email": "srinivasbhangi24@gmail.com",
+      "phone": "+91-8310613316",
+      "skills": [
+        "Java",
+        "Python",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "REST APIs",
+        "MySQL",
+        "MongoDB",
+        "Data Structures and Algorithms",
+        "Operating Systems",
+        "Object-Oriented Programming"
+      ],
+      "primary_stack": "React & Python",
+      "experience_level": "Entry-level",
+      "domain_exposure": [
+        "Web Development",
+        "Software Development"
+      ],
+      "resume_path": "backend_uploads\\cb006855-5a67-45e8-b198-69b36d386024.pdf",
+      "_id": "71fe3977-fb03-4935-871d-6eba88a6257e",
+      "created_at": "2026-06-30T08:03:38.258873"
+    },
+    "target_role": "full_stack",
+    "summary": {
+      "overall_score": 16,
+      "readiness_level": "Not Ready",
+      "strengths": [
+        "Basic understanding of useState",
+        "Familiarity with React",
+        "Awareness of component-level state management"
+      ],
+      "weaknesses": [
+        "Lack of understanding of global state management with Redux",
+        "Inability to articulate differences between useState and useContext"
+      ],
+      "confidence_level": 50,
+      "skills_analysis": [
+        {
+          "skill": "State Management",
+          "rating": 20
+        },
+        {
+          "skill": "React",
+          "rating": 40
+        },
+        {
+          "skill": "System Design",
+          "rating": 10
+        }
+      ],
+      "learning_recommendations": [
+        "Read the official React documentation on state management and context API",
+        "Study the differences between useState and useContext, and how to apply them in a React application",
+        "Learn about Redux and its role in global state management, and practice implementing it in a project"
+      ],
+      "topic_coverage": [
+        {
+          "topic": "Frontend State Management",
+          "covered": false
+        },
+        {
+          "topic": "React State Management",
+          "covered": false
+        },
+        {
+          "topic": "State Management in React",
+          "covered": false
+        }
+      ],
+      "timeline": [
+        {
+          "event": "Question 1 Answered",
+          "time_elapsed_sec": 74,
+          "score": 2
+        },
+        {
+          "event": "Question 2 Answered",
+          "time_elapsed_sec": 128,
+          "score": 2
+        },
+        {
+          "event": "Question 3 Answered",
+          "time_elapsed_sec": 149,
+          "score": 0
+        },
+        {
+          "event": "Question 4 Answered",
+          "time_elapsed_sec": 215,
+          "score": 4
+        },
+        {
+          "event": "Question 5 Answered",
+          "time_elapsed_sec": 225,
+          "score": 0
+        }
+      ]
+    },
+    "transcript": [
+      {
+        "question": "What is the primary difference between using component-level state management (such as useState) and a global state library (like Redux) in a React application?",
+        "answer": "Component level management manages the project by divinding the project into different components and it uses single page application.",
+        "score": 2,
+        "feedback": "The response is incomplete and lacks detail on the primary difference between component-level state management and global state management, specifically regarding useState and Redux.",
+        "metadata": {
+          "topic": "Frontend State Management",
+          "difficulty_level": "Easy",
+          "expected_concepts": [
+            "component-level state",
+            "global state management",
+            "useState",
+            "useContext",
+            "Redux"
+          ],
+          "retrieved_source_chunk": "Book: Full Stack Web Development Patterns\nAuthor: Architectural Designs\nReference Textbook for Candidate Technical Interviews",
+          "similarity_score": 0.31273800134658813,
+          "reference_book": "Full_Stack_Web_Development.pdf",
+          "chapter": "Unknown",
+          "page_number": 1
+        }
+      },
+      {
+        "question": "What are the main differences between using the useState hook and the useContext hook for state management in a React application, and when would you use each?",
+        "answer": "useState hook is used for updating the content dynamically and useEffect hook is used for performing sideeffects.",
+        "score": 2,
+        "feedback": "The response incorrectly mentions useEffect instead of useContext and fails to address the differences between useState and useContext for state management in a React application.",
+        "metadata": {
+          "topic": "Frontend State Management",
+          "difficulty_level": "Easy",
+          "expected_concepts": [
+            "useState",
+            "useContext",
+            "component-level state management",
+            "local state distribution"
+          ],
+          "retrieved_source_chunk": "Chapter 2 Frontend State Management\nFull Stack Web Development Patterns - Architectural Designs\nState management is crucial for single-page applications. React uses\ncomponent-level state (useState) and context (useContext) for local state\ndistribution. Global state libraries like Redux or Zustand manage application\nstate in a centralized store. Server state libraries like React Query handle\ncaching, synchronizing, and updating server state in the UI, reducing\nboilerplate and improving performance.",
+          "similarity_score": 0.7738329172134399,
+          "reference_book": "Full_Stack_Web_Development.pdf",
+          "chapter": "Chapter 2 Frontend State Management",
+          "page_number": 3
+        }
+      },
+      {
+        "question": "How does the useContext hook facilitate local state distribution across components in a React application, and what are the key benefits of using it for sharing state between components?",
+        "answer": "abc",
+        "score": 0,
+        "feedback": "The response does not address the question about how the useContext hook facilitates local state distribution across components in a React application, and does not provide any information about the key benefits of using it for sharing state between components.",
+        "metadata": {
+          "topic": "React State Management",
+          "difficulty_level": "Easy",
+          "expected_concepts": [
+            "useContext",
+            "local state distribution",
+            "component-level state management"
+          ],
+          "retrieved_source_chunk": "Chapter 2 Frontend State Management\nFull Stack Web Development Patterns - Architectural Designs\nState management is crucial for single-page applications. React uses\ncomponent-level state (useState) and context (useContext) for local state\ndistribution. Global state libraries like Redux or Zustand manage application\nstate in a centralized store. Server state libraries like React Query handle\ncaching, synchronizing, and updating server state in the UI, reducing\nboilerplate and improving performance.",
+          "similarity_score": 0.7096154093742371,
+          "reference_book": "Full_Stack_Web_Development.pdf",
+          "chapter": "Chapter 2 Frontend State Management",
+          "page_number": 3
+        }
+      },
+      {
+        "question": "What is the primary difference between using useState for component-level state management and using a global state library like Redux in a React application?",
+        "answer": "useState helps to build project wth updating content dynamically and when state variable triggers it automatically re renders",
+        "score": 4,
+        "feedback": "Your response is partially correct in mentioning useState for dynamic content, but it lacks detail on the primary difference between useState and Redux, specifically regarding component-level state versus global state management.",
+        "metadata": {
+          "topic": "Frontend State Management",
+          "difficulty_level": "Easy",
+          "expected_concepts": [
+            "useState",
+            "Redux",
+            "component-level state",
+            "global state management"
+          ],
+          "retrieved_source_chunk": "Chapter 2 Frontend State Management\nFull Stack Web Development Patterns - Architectural Designs\nState management is crucial for single-page applications. React uses\ncomponent-level state (useState) and context (useContext) for local state\ndistribution. Global state libraries like Redux or Zustand manage application\nstate in a centralized store. Server state libraries like React Query handle\ncaching, synchronizing, and updating server state in the UI, reducing\nboilerplate and improving performance.",
+          "similarity_score": 0.7327336072921753,
+          "reference_book": "Full_Stack_Web_Development.pdf",
+          "chapter": "Chapter 2 Frontend State Management",
+          "page_number": 3
+        }
+      },
+      {
+        "question": "What are the primary benefits of using a global state library like Redux in a React application, and how does it differ from using component-level state management with useState?",
+        "answer": "abc",
+        "score": 0,
+        "feedback": "The response does not address the question and lacks any relevant information about the benefits of using a global state library like Redux or how it differs from using component-level state management with useState.",
+        "metadata": {
+          "topic": "State Management in React",
+          "difficulty_level": "Easy",
+          "expected_concepts": [
+            "Redux",
+            "component-level state",
+            "global state management",
+            "useState"
+          ],
+          "retrieved_source_chunk": "Chapter 2 Frontend State Management\nFull Stack Web Development Patterns - Architectural Designs\nState management is crucial for single-page applications. React uses\ncomponent-level state (useState) and context (useContext) for local state\ndistribution. Global state libraries like Redux or Zustand manage application\nstate in a centralized store. Server state libraries like React Query handle\ncaching, synchronizing, and updating server state in the UI, reducing\nboilerplate and improving performance.",
+          "similarity_score": 0.7191980481147766,
+          "reference_book": "Full_Stack_Web_Development.pdf",
+          "chapter": "Chapter 2 Frontend State Management",
+          "page_number": 3
+        }
+      }
+    ],
+    "created_at": "2026-06-30T08:07:31.202809",
+    "_id": "1fb8599f-40f5-436f-aac9-7d417508f010"
+  },
+  {
+    "session_id": "0fd993bd-c091-49de-a640-b7bd6f3f97c9",
+    "candidate": {
+      "name": "Sriniv As B",
+      "email": "srinivasbhangi24@gmail.com",
+      "phone": "+91-8310613316",
+      "skills": [
+        "Java",
+        "Python",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "REST APIs",
+        "MySQL",
+        "MongoDB",
+        "Data Structures and Algorithms",
+        "Operating Systems",
+        "Object-Oriented Programming"
+      ],
+      "primary_stack": "React & Python",
+      "experience_level": "Entry-level",
+      "domain_exposure": [
+        "Web Development",
+        "Software Development",
+        "Data Science"
+      ],
+      "resume_path": "backend_uploads\\670df242-c8da-4014-b7b6-74fa4e8fc97b.pdf",
+      "_id": "d2673e41-7718-4b02-a7be-5ab1ab240be1",
+      "created_at": "2026-06-30T08:15:22.912993"
+    },
+    "target_role": "full_stack",
+    "summary": {
+      "overall_score": 28,
+      "readiness_level": "Not Ready",
+      "strengths": [
+        "Basic understanding of useState",
+        "Familiarity with useContext",
+        "Awareness of React hooks"
+      ],
+      "weaknesses": [
+        "Lack of understanding of global state management using Redux",
+        "Inability to compare and contrast different state management approaches",
+        "Limited knowledge of real-time data exchange using WebSockets"
+      ],
+      "confidence_level": 60,
+      "skills_analysis": [
+        {
+          "skill": "React State Management",
+          "rating": 40
+        },
+        {
+          "skill": "Global State Management",
+          "rating": 20
+        },
+        {
+          "skill": "Real-time Data Exchange",
+          "rating": 10
+        }
+      ],
+      "learning_recommendations": [
+        "Read Chapter 5 of 'React: Up & Running' to understand global state management using Redux",
+        "Study the official React documentation on useContext and useState to improve understanding of local state management",
+        "Review the MDN Web Docs on WebSockets to learn about real-time data exchange in single-page applications"
+      ],
+      "topic_coverage": [
+        {
+          "topic": "Frontend State Management",
+          "covered": false
+        },
+        {
+          "topic": "Web Protocols and Real-time Communication",
+          "covered": false
+        }
+      ],
+      "timeline": [
+        {
+          "event": "Question 1 Answered",
+          "time_elapsed_sec": 77,
+          "score": 4
+        },
+        {
+          "event": "Question 2 Answered",
+          "time_elapsed_sec": 129,
+          "score": 6
+        },
+        {
+          "event": "Question 3 Answered",
+          "time_elapsed_sec": 160,
+          "score": 0
+        },
+        {
+          "event": "Question 4 Answered",
+          "time_elapsed_sec": 201,
+          "score": 4
+        },
+        {
+          "event": "Question 5 Answered",
+          "time_elapsed_sec": 209,
+          "score": 0
+        }
+      ]
+    },
+    "transcript": [
+      {
+        "question": "What is the primary difference between using React's useState and a global state management library like Redux for managing application state in a single-page application?",
+        "answer": "useState is used for local storage ,meaning the data is confined in single component.\nuseEffect is used for performing side effects like fetching api.",
+        "score": 4,
+        "feedback": "Your response is partially correct but missing key details on the primary difference between useState and Redux, and also incorrectly introduces useEffect which is not relevant to the question",
+        "metadata": {
+          "topic": "Frontend State Management",
+          "difficulty_level": "Easy",
+          "expected_concepts": [
+            "useState",
+            "useContext",
+            "Redux",
+            "global state management"
+          ],
+          "retrieved_source_chunk": "Book: Full Stack Web Development Patterns\nAuthor: Architectural Designs\nReference Textbook for Candidate Technical Interviews",
+          "similarity_score": 0.31273800134658813,
+          "reference_book": "Full_Stack_Web_Development.pdf",
+          "chapter": "Unknown",
+          "page_number": 1
+        }
+      },
+      {
+        "question": "How does React's useContext hook facilitate the sharing of state between components without passing props down manually, and what are the benefits of using it over other state management approaches?",
+        "answer": "the usecontext hook allows components to subscribe to a context object",
+        "score": 6,
+        "feedback": "Your response is partially correct but lacks detail on how useContext facilitates state sharing and its benefits over other approaches",
+        "metadata": {
+          "topic": "Frontend State Management",
+          "difficulty_level": "Easy",
+          "expected_concepts": [
+            "useContext",
+            "component-level state",
+            "state distribution"
+          ],
+          "retrieved_source_chunk": "Chapter 2 Frontend State Management\nFull Stack Web Development Patterns - Architectural Designs\nState management is crucial for single-page applications. React uses\ncomponent-level state (useState) and context (useContext) for local state\ndistribution. Global state libraries like Redux or Zustand manage application\nstate in a centralized store. Server state libraries like React Query handle\ncaching, synchronizing, and updating server state in the UI, reducing\nboilerplate and improving performance.",
+          "similarity_score": 0.7475942969322205,
+          "reference_book": "Full_Stack_Web_Development.pdf",
+          "chapter": "Chapter 2 Frontend State Management",
+          "page_number": 3
+        }
+      },
+      {
+        "question": "How does the component-level state management approach using useState in React differ from the global state management approach using Redux, and what are the scenarios where you would prefer one over the other?",
+        "answer": "abc",
+        "score": 0,
+        "feedback": "The response does not provide any meaningful information or comparison between component-level state management using useState and global state management using Redux, and does not discuss scenarios where one approach is preferred over the other.",
+        "metadata": {
+          "topic": "Frontend State Management",
+          "difficulty_level": "Easy",
+          "expected_concepts": [
+            "component-level state",
+            "global state management",
+            "useState",
+            "Redux",
+            "state management comparison"
+          ],
+          "retrieved_source_chunk": "Chapter 2 Frontend State Management\nFull Stack Web Development Patterns - Architectural Designs\nState management is crucial for single-page applications. React uses\ncomponent-level state (useState) and context (useContext) for local state\ndistribution. Global state libraries like Redux or Zustand manage application\nstate in a centralized store. Server state libraries like React Query handle\ncaching, synchronizing, and updating server state in the UI, reducing\nboilerplate and improving performance.",
+          "similarity_score": 0.6720920205116272,
+          "reference_book": "Full_Stack_Web_Development.pdf",
+          "chapter": "Chapter 2 Frontend State Management",
+          "page_number": 3
+        }
+      },
+      {
+        "question": "What is the primary purpose of the useState hook in React, and how does it enable component-level state management in a single-page application?",
+        "answer": "useStete is a react hook which as one state variable and updater function.",
+        "score": 4,
+        "feedback": "Your response is partially correct but lacks detail on the primary purpose of useState and its role in component-level state management in single-page applications",
+        "metadata": {
+          "topic": "Frontend State Management",
+          "difficulty_level": "Easy",
+          "expected_concepts": [
+            "useState",
+            "component-level state",
+            "single-page applications"
+          ],
+          "retrieved_source_chunk": "Chapter 2 Frontend State Management\nFull Stack Web Development Patterns - Architectural Designs\nState management is crucial for single-page applications. React uses\ncomponent-level state (useState) and context (useContext) for local state\ndistribution. Global state libraries like Redux or Zustand manage application\nstate in a centralized store. Server state libraries like React Query handle\ncaching, synchronizing, and updating server state in the UI, reducing\nboilerplate and improving performance.",
+          "similarity_score": 0.7517538666725159,
+          "reference_book": "Full_Stack_Web_Development.pdf",
+          "chapter": "Chapter 2 Frontend State Management",
+          "page_number": 3
+        }
+      },
+      {
+        "question": "How do WebSockets differ from traditional HTTP requests in terms of establishing and maintaining a connection for real-time data exchange in a single-page application?",
+        "answer": "abc",
+        "score": 0,
+        "feedback": "The response does not address the question about WebSockets and HTTP requests in the context of real-time data exchange in single-page applications.",
+        "metadata": {
+          "topic": "Web Protocols and Real-time Communication",
+          "difficulty_level": "Easy",
+          "expected_concepts": [
+            "WebSockets",
+            "HTTP requests",
+            "real-time applications",
+            "single-page applications"
+          ],
+          "retrieved_source_chunk": "Chapter 2 Frontend State Management\nFull Stack Web Development Patterns - Architectural Designs\nState management is crucial for single-page applications. React uses\ncomponent-level state (useState) and context (useContext) for local state\ndistribution. Global state libraries like Redux or Zustand manage application\nstate in a centralized store. Server state libraries like React Query handle\ncaching, synchronizing, and updating server state in the UI, reducing\nboilerplate and improving performance.",
+          "similarity_score": 0.716742992401123,
+          "reference_book": "Full_Stack_Web_Development.pdf",
+          "chapter": "Chapter 2 Frontend State Management",
+          "page_number": 3
+        }
+      }
+    ],
+    "created_at": "2026-06-30T08:18:59.064216",
+    "_id": "b171251c-98dd-44b9-ad81-f6322e804425"
+  },
+  {
+    "session_id": "c1cdbf09-a126-49ab-9ed3-0dac944d306f",
+    "candidate": {
+      "name": "Sriniv As B",
+      "email": "srinivasbhangi24@gmail.com",
+      "phone": "+91-8310613316",
+      "skills": [
+        "Java",
+        "Python",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "REST APIs",
+        "MySQL",
+        "MongoDB",
+        "Data Structures and Algorithms",
+        "Operating Systems",
+        "Object-Oriented Programming"
+      ],
+      "primary_stack": "React & Python",
+      "experience_level": "Entry-level",
+      "domain_exposure": [
+        "Web Development",
+        "Software Development"
+      ],
+      "resume_path": "backend_uploads\\838f2490-dc9a-4794-a088-4c2e63d762ae.pdf",
+      "_id": "b318f40f-c822-4608-8073-0dfc08c50464",
+      "created_at": "2026-06-30T08:24:10.261649"
+    },
+    "target_role": "full_stack",
+    "summary": {
+      "overall_score": 18,
+      "readiness_level": "Not Ready",
+      "strengths": [
+        "Familiarity with useState",
+        "Basic understanding of component-level state management",
+        "Awareness of useContext"
+      ],
+      "weaknesses": [
+        "Lack of understanding of global state management with Redux",
+        "Inability to explain differences between useState and Redux",
+        "Insufficient knowledge of React hooks and their applications"
+      ],
+      "confidence_level": 60,
+      "skills_analysis": [
+        {
+          "skill": "React State Management",
+          "rating": 40
+        },
+        {
+          "skill": "Redux",
+          "rating": 20
+        },
+        {
+          "skill": "System Design",
+          "rating": 30
+        }
+      ],
+      "learning_recommendations": [
+        "Read the official React documentation on state management and hooks",
+        "Study the basics of Redux and its integration with React",
+        "Review the differences between local and global state management in React applications"
+      ],
+      "topic_coverage": [
+        {
+          "topic": "Frontend State Management",
+          "covered": false
+        },
+        {
+          "topic": "State Management in React",
+          "covered": false
+        }
+      ],
+      "timeline": [
+        {
+          "event": "Question 1 Answered",
+          "time_elapsed_sec": 45,
+          "score": 6
+        },
+        {
+          "event": "Question 2 Answered",
+          "time_elapsed_sec": 84,
+          "score": 2
+        },
+        {
+          "event": "Question 3 Answered",
+          "time_elapsed_sec": 93,
+          "score": 1
+        },
+        {
+          "event": "Question 4 Answered",
+          "time_elapsed_sec": 102,
+          "score": 0
+        },
+        {
+          "event": "Question 5 Answered",
+          "time_elapsed_sec": 114,
+          "score": 0
+        }
+      ]
+    },
+    "transcript": [
+      {
+        "question": "What is the primary difference between using component-level state management with React's useState and a global state library like Redux?",
+        "answer": "useStet is ideal for isolated state that doesn't need to be shared widely",
+        "score": 6,
+        "feedback": "Your response is partially correct but lacks detail on the differences between component-level state management with useState and global state management with Redux, and does not mention useContext",
+        "metadata": {
+          "topic": "Frontend State Management",
+          "difficulty_level": "Easy",
+          "expected_concepts": [
+            "useState",
+            "useContext",
+            "Redux",
+            "component-level state",
+            "global state management"
+          ],
+          "retrieved_source_chunk": "Book: Full Stack Web Development Patterns\nAuthor: Architectural Designs\nReference Textbook for Candidate Technical Interviews",
+          "similarity_score": 0.31273800134658813,
+          "reference_book": "Full_Stack_Web_Development.pdf",
+          "chapter": "Unknown",
+          "page_number": 1
+        }
+      },
+      {
+        "question": "How does React's useContext differ from using a global state library like Redux for state management in a React application?",
+        "answer": "useContext is used with dependency,non dependency,empty dependency array",
+        "score": 2,
+        "feedback": "The response does not adequately address the differences between React's useContext and using a global state library like Redux for state management, missing key points on global state management and centralized stores.",
+        "metadata": {
+          "topic": "Frontend State Management",
+          "difficulty_level": "Easy",
+          "expected_concepts": [
+            "useContext",
+            "Redux",
+            "global state management"
+          ],
+          "retrieved_source_chunk": "Chapter 2 Frontend State Management\nFull Stack Web Development Patterns - Architectural Designs\nState management is crucial for single-page applications. React uses\ncomponent-level state (useState) and context (useContext) for local state\ndistribution. Global state libraries like Redux or Zustand manage application\nstate in a centralized store. Server state libraries like React Query handle\ncaching, synchronizing, and updating server state in the UI, reducing\nboilerplate and improving performance.",
+          "similarity_score": 0.7475942969322205,
+          "reference_book": "Full_Stack_Web_Development.pdf",
+          "chapter": "Chapter 2 Frontend State Management",
+          "page_number": 3
+        }
+      },
+      {
+        "question": "What is the primary purpose of using a global state library like Redux in a React application, and how does it differ from React's built-in state management capabilities?",
+        "answer": "ac",
+        "score": 1,
+        "feedback": "The response is incomplete and does not address the question. It lacks detail on the primary purpose of using a global state library like Redux and how it differs from React's built-in state management capabilities.",
+        "metadata": {
+          "topic": "State Management in React",
+          "difficulty_level": "Easy",
+          "expected_concepts": [
+            "Redux",
+            "global state management",
+            "React state management"
+          ],
+          "retrieved_source_chunk": "Chapter 2 Frontend State Management\nFull Stack Web Development Patterns - Architectural Designs\nState management is crucial for single-page applications. React uses\ncomponent-level state (useState) and context (useContext) for local state\ndistribution. Global state libraries like Redux or Zustand manage application\nstate in a centralized store. Server state libraries like React Query handle\ncaching, synchronizing, and updating server state in the UI, reducing\nboilerplate and improving performance.",
+          "similarity_score": 0.6897741556167603,
+          "reference_book": "Full_Stack_Web_Development.pdf",
+          "chapter": "Chapter 2 Frontend State Management",
+          "page_number": 3
+        }
+      },
+      {
+        "question": "What is the main difference between using React's built-in useState hook for state management and using a global state library like Redux in a React application?",
+        "answer": "abc",
+        "score": 0,
+        "feedback": "The response does not provide any meaningful information or comparison between using React's useState hook and a global state library like Redux for state management in a React application.",
+        "metadata": {
+          "topic": "Frontend State Management",
+          "difficulty_level": "Easy",
+          "expected_concepts": [
+            "useState",
+            "Redux",
+            "global state management",
+            "local state management"
+          ],
+          "retrieved_source_chunk": "Chapter 2 Frontend State Management\nFull Stack Web Development Patterns - Architectural Designs\nState management is crucial for single-page applications. React uses\ncomponent-level state (useState) and context (useContext) for local state\ndistribution. Global state libraries like Redux or Zustand manage application\nstate in a centralized store. Server state libraries like React Query handle\ncaching, synchronizing, and updating server state in the UI, reducing\nboilerplate and improving performance.",
+          "similarity_score": 0.6993286609649658,
+          "reference_book": "Full_Stack_Web_Development.pdf",
+          "chapter": "Chapter 2 Frontend State Management",
+          "page_number": 3
+        }
+      },
+      {
+        "question": "Can you explain the main purpose of using the useState hook in a React application and provide a simple example of how it is used for local state management?",
+        "answer": "abc",
+        "score": 0,
+        "feedback": "The response does not address the question, missing explanation of useState hook and local state management in React",
+        "metadata": {
+          "topic": "Frontend State Management",
+          "difficulty_level": "Easy",
+          "expected_concepts": [
+            "useState",
+            "local state management",
+            "React hooks"
+          ],
+          "retrieved_source_chunk": "Chapter 2 Frontend State Management\nFull Stack Web Development Patterns - Architectural Designs\nState management is crucial for single-page applications. React uses\ncomponent-level state (useState) and context (useContext) for local state\ndistribution. Global state libraries like Redux or Zustand manage application\nstate in a centralized store. Server state libraries like React Query handle\ncaching, synchronizing, and updating server state in the UI, reducing\nboilerplate and improving performance.",
+          "similarity_score": 0.7485727071762085,
+          "reference_book": "Full_Stack_Web_Development.pdf",
+          "chapter": "Chapter 2 Frontend State Management",
+          "page_number": 3
+        }
+      }
+    ],
+    "created_at": "2026-06-30T08:26:11.439237",
+    "_id": "825dd9b9-3638-4845-a5d5-7b8a29c7ba86"
+  }
+]

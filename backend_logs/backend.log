@@ -1,0 +1,135 @@
+[2026-06-25 13:23:49] INFO [candidate_screener:models.py:11] - Groq client successfully initialized.
+[2026-06-25 13:23:50] INFO [candidate_screener:main.py:27] - Initializing Backend Application...
+[2026-06-25 13:23:50] INFO [candidate_screener:database.py:17] - Attempting to connect to MongoDB at mongodb://localhost:27017...
+[2026-06-25 13:23:52] WARNING [candidate_screener:database.py:29] - MongoDB connection failed: localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 2.0s, Topology Description: <TopologyDescription id: 6a3cde8e84a2570964a2dd48, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>. Falling back to local file-backed MockDatabase (JSON-based) database layer.
+[2026-06-25 13:23:52] INFO [candidate_screener:database.py:37] - MockDatabase initialized at C:\Users\user\rag\backend_data.
+[2026-06-25 13:23:52] INFO [candidate_screener:book_generator.py:232] - Generating mock books in backend_knowledge_base\ai_ml using ReportLab...
+[2026-06-25 13:23:52] INFO [candidate_screener:book_generator.py:290] - Successfully generated PDF book: backend_knowledge_base\ai_ml\Machine_Learning_Tom_Mitchell.pdf
+[2026-06-25 13:23:52] INFO [candidate_screener:book_generator.py:290] - Successfully generated PDF book: backend_knowledge_base\ai_ml\The_Hundred_Page_Machine_Learning_Book_Andriy_Burkov.pdf
+[2026-06-25 13:23:52] INFO [candidate_screener:book_generator.py:290] - Successfully generated PDF book: backend_knowledge_base\ai_ml\Machine_Learning_for_Absolute_Beginners.pdf
+[2026-06-25 13:23:52] INFO [candidate_screener:book_generator.py:232] - Generating mock books in backend_knowledge_base\data_science using ReportLab...
+[2026-06-25 13:23:52] INFO [candidate_screener:book_generator.py:290] - Successfully generated PDF book: backend_knowledge_base\data_science\Introduction_to_ML_with_Python.pdf
+[2026-06-25 13:23:52] INFO [candidate_screener:book_generator.py:290] - Successfully generated PDF book: backend_knowledge_base\data_science\Master_Machine_Learning_Algorithms.pdf
+[2026-06-25 13:23:52] INFO [candidate_screener:book_generator.py:232] - Generating mock books in backend_knowledge_base\backend using ReportLab...
+[2026-06-25 13:23:52] INFO [candidate_screener:book_generator.py:290] - Successfully generated PDF book: backend_knowledge_base\backend\Designing_Data_Intensive_Applications.pdf
+[2026-06-25 13:23:52] INFO [candidate_screener:book_generator.py:290] - Successfully generated PDF book: backend_knowledge_base\backend\Clean_Architecture.pdf
+[2026-06-25 13:23:52] INFO [candidate_screener:book_generator.py:232] - Generating mock books in backend_knowledge_base\full_stack using ReportLab...
+[2026-06-25 13:23:52] INFO [candidate_screener:book_generator.py:290] - Successfully generated PDF book: backend_knowledge_base\full_stack\Full_Stack_Web_Development.pdf
+[2026-06-25 13:23:52] INFO [candidate_screener:rag.py:24] - Initializing HuggingFace Embeddings (all-MiniLM-L6-v2)...
+[2026-06-25 13:24:10] INFO [candidate_screener:rag.py:30] - HuggingFace Embeddings model loaded.
+[2026-06-25 13:24:10] INFO [candidate_screener:rag.py:143] - Rebuilding vector database for role: 'ai_ml'...
+[2026-06-25 13:24:12] INFO [candidate_screener:rag.py:161] - FAISS index built and saved for 'ai_ml' with 13 chunks.
+[2026-06-25 13:24:12] INFO [candidate_screener:rag.py:143] - Rebuilding vector database for role: 'data_science'...
+[2026-06-25 13:24:12] INFO [candidate_screener:rag.py:161] - FAISS index built and saved for 'data_science' with 6 chunks.
+[2026-06-25 13:24:12] INFO [candidate_screener:rag.py:143] - Rebuilding vector database for role: 'backend'...
+[2026-06-25 13:24:13] INFO [candidate_screener:rag.py:161] - FAISS index built and saved for 'backend' with 7 chunks.
+[2026-06-25 13:24:13] INFO [candidate_screener:rag.py:143] - Rebuilding vector database for role: 'full_stack'...
+[2026-06-25 13:24:13] INFO [candidate_screener:rag.py:161] - FAISS index built and saved for 'full_stack' with 3 chunks.
+[2026-06-25 13:24:13] INFO [candidate_screener:main.py:39] - RAG Initialization complete.
+[2026-06-25 13:35:42] INFO [candidate_screener:interview.py:36] - Received resume upload request: Srinivas_Resume.pdf
+[2026-06-25 13:35:42] INFO [candidate_screener:interview.py:49] - Saved resume to backend_uploads\564acfb5-b354-45f7-9726-b2d456cf1e89.pdf
+[2026-06-25 13:35:42] INFO [candidate_screener:resume.py:76] - Sending resume text to Groq for parsing...
+[2026-06-25 13:35:44] INFO [candidate_screener:resume.py:91] - Successfully parsed resume using pypdf + Groq. Extracted name: Sriniv As B
+[2026-06-25 13:35:55] INFO [candidate_screener:interview.py:65] - Registering candidate: Sriniv As B
+[2026-06-25 13:35:55] INFO [candidate_screener:interview.py:72] - Registered candidate profile with ID fcd64fb6-bf7f-4370-921c-78847b928640
+[2026-06-25 13:35:55] INFO [candidate_screener:interview.py:83] - Starting interview session for candidate fcd64fb6-bf7f-4370-921c-78847b928640, role: full_stack
+[2026-06-25 13:35:56] INFO [candidate_screener:interview.py:179] - Interview session e492468f-14d0-46a1-b5f5-913b62b7f0b3 successfully created.
+[2026-06-25 13:35:56] INFO [candidate_screener:interview.py:197] - Retrieving state for session e492468f-14d0-46a1-b5f5-913b62b7f0b3
+[2026-06-25 13:35:56] INFO [candidate_screener:interview.py:197] - Retrieving state for session e492468f-14d0-46a1-b5f5-913b62b7f0b3
+[2026-06-25 13:36:59] INFO [candidate_screener:interview.py:36] - Received resume upload request: Srinivas_Resume.pdf
+[2026-06-25 13:36:59] INFO [candidate_screener:interview.py:49] - Saved resume to backend_uploads\ff628e71-5395-4c08-94b1-571b4453bbae.pdf
+[2026-06-25 13:36:59] INFO [candidate_screener:resume.py:76] - Sending resume text to Groq for parsing...
+[2026-06-25 13:36:59] INFO [candidate_screener:resume.py:91] - Successfully parsed resume using pypdf + Groq. Extracted name: Sriniv As B
+[2026-06-25 13:37:10] INFO [candidate_screener:interview.py:65] - Registering candidate: Sriniv As B
+[2026-06-25 13:37:10] INFO [candidate_screener:interview.py:72] - Registered candidate profile with ID 1d361ce8-27ec-4fd1-943b-d9c79e70eca4
+[2026-06-25 13:37:10] INFO [candidate_screener:interview.py:83] - Starting interview session for candidate 1d361ce8-27ec-4fd1-943b-d9c79e70eca4, role: full_stack
+[2026-06-25 13:37:11] INFO [candidate_screener:interview.py:179] - Interview session ee84cfff-2c6d-445d-a39c-5e95acd75a22 successfully created.
+[2026-06-25 13:37:11] INFO [candidate_screener:interview.py:197] - Retrieving state for session ee84cfff-2c6d-445d-a39c-5e95acd75a22
+[2026-06-25 13:37:11] INFO [candidate_screener:interview.py:197] - Retrieving state for session ee84cfff-2c6d-445d-a39c-5e95acd75a22
+[2026-06-25 14:38:22] INFO [candidate_screener:models.py:11] - Groq client successfully initialized.
+[2026-06-25 14:38:54] INFO [candidate_screener:models.py:11] - Groq client successfully initialized.
+[2026-06-25 14:38:54] INFO [candidate_screener:main.py:27] - Initializing Backend Application...
+[2026-06-25 14:38:54] INFO [candidate_screener:database.py:17] - Attempting to connect to MongoDB at mongodb://localhost:27017...
+[2026-06-25 14:38:57] WARNING [candidate_screener:database.py:29] - MongoDB connection failed: No servers found yet, Timeout: 2.0s, Topology Description: <TopologyDescription id: 6a3cf0264514ed8365d4cab3, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None>]>. Falling back to local file-backed MockDatabase (JSON-based) database layer.
+[2026-06-25 14:38:57] INFO [candidate_screener:database.py:37] - MockDatabase initialized at C:\Users\user\rag\backend_data.
+[2026-06-25 14:38:57] INFO [candidate_screener:book_generator.py:229] - Knowledge base folder for 'ai_ml' already contains books. Skipping generation.
+[2026-06-25 14:38:57] INFO [candidate_screener:book_generator.py:229] - Knowledge base folder for 'data_science' already contains books. Skipping generation.
+[2026-06-25 14:38:57] INFO [candidate_screener:book_generator.py:229] - Knowledge base folder for 'backend' already contains books. Skipping generation.
+[2026-06-25 14:38:57] INFO [candidate_screener:book_generator.py:229] - Knowledge base folder for 'full_stack' already contains books. Skipping generation.
+[2026-06-25 14:38:57] INFO [candidate_screener:rag.py:24] - Initializing HuggingFace Embeddings (all-MiniLM-L6-v2)...
+[2026-06-25 14:39:03] INFO [candidate_screener:rag.py:30] - HuggingFace Embeddings model loaded.
+[2026-06-25 14:39:03] INFO [candidate_screener:rag.py:165] - Loading existing FAISS index for role: 'ai_ml'...
+[2026-06-25 14:39:04] INFO [candidate_screener:rag.py:172] - Successfully loaded FAISS index for 'ai_ml'.
+[2026-06-25 14:39:04] INFO [candidate_screener:rag.py:165] - Loading existing FAISS index for role: 'data_science'...
+[2026-06-25 14:39:04] INFO [candidate_screener:rag.py:172] - Successfully loaded FAISS index for 'data_science'.
+[2026-06-25 14:39:04] INFO [candidate_screener:rag.py:165] - Loading existing FAISS index for role: 'backend'...
+[2026-06-25 14:39:04] INFO [candidate_screener:rag.py:172] - Successfully loaded FAISS index for 'backend'.
+[2026-06-25 14:39:04] INFO [candidate_screener:rag.py:165] - Loading existing FAISS index for role: 'full_stack'...
+[2026-06-25 14:39:04] INFO [candidate_screener:rag.py:172] - Successfully loaded FAISS index for 'full_stack'.
+[2026-06-25 14:39:04] INFO [candidate_screener:main.py:39] - RAG Initialization complete.
+[2026-06-25 14:41:49] INFO [candidate_screener:interview.py:36] - Received resume upload request: Srinivas_Resume.pdf
+[2026-06-25 14:41:49] INFO [candidate_screener:interview.py:49] - Saved resume to backend_uploads\59fa3b74-0c1c-42b9-aaaf-cd30b60df45d.pdf
+[2026-06-25 14:41:49] INFO [candidate_screener:resume.py:76] - Sending resume text to Groq for parsing...
+[2026-06-25 14:41:51] INFO [candidate_screener:resume.py:91] - Successfully parsed resume using pypdf + Groq. Extracted name: Sriniv As B
+[2026-06-25 14:42:14] INFO [candidate_screener:interview.py:65] - Registering candidate: Sriniv As B
+[2026-06-25 14:42:14] INFO [candidate_screener:interview.py:72] - Registered candidate profile with ID b2731d79-68a4-468b-95da-2bc55f21f998
+[2026-06-25 14:42:14] INFO [candidate_screener:interview.py:83] - Starting interview session for candidate b2731d79-68a4-468b-95da-2bc55f21f998, role: backend
+[2026-06-25 14:42:16] INFO [candidate_screener:interview.py:179] - Interview session cf261748-00fe-4701-b97e-2c700fbaf312 successfully created.
+[2026-06-25 14:42:16] INFO [candidate_screener:interview.py:197] - Retrieving state for session cf261748-00fe-4701-b97e-2c700fbaf312
+[2026-06-25 14:42:16] INFO [candidate_screener:interview.py:197] - Retrieving state for session cf261748-00fe-4701-b97e-2c700fbaf312
+[2026-06-25 14:42:52] INFO [candidate_screener:interview.py:197] - Retrieving state for session cf261748-00fe-4701-b97e-2c700fbaf312
+[2026-06-25 14:42:52] INFO [candidate_screener:interview.py:197] - Retrieving state for session cf261748-00fe-4701-b97e-2c700fbaf312
+[2026-06-25 14:43:53] INFO [candidate_screener:interview.py:36] - Received resume upload request: Srinivas_Resume.pdf
+[2026-06-25 14:43:53] INFO [candidate_screener:interview.py:49] - Saved resume to backend_uploads\9dd9838e-2cad-4d40-aae2-bff56cf9c5a3.pdf
+[2026-06-25 14:43:54] INFO [candidate_screener:resume.py:76] - Sending resume text to Groq for parsing...
+[2026-06-25 14:43:54] INFO [candidate_screener:resume.py:91] - Successfully parsed resume using pypdf + Groq. Extracted name: Sriniv As B
+[2026-06-25 14:46:49] INFO [candidate_screener:interview.py:197] - Retrieving state for session cf261748-00fe-4701-b97e-2c700fbaf312
+[2026-06-25 14:46:49] INFO [candidate_screener:interview.py:197] - Retrieving state for session cf261748-00fe-4701-b97e-2c700fbaf312
+[2026-06-25 14:47:35] INFO [candidate_screener:interview.py:234] - Submitting answer for session cf261748-00fe-4701-b97e-2c700fbaf312
+[2026-06-25 14:48:35] INFO [candidate_screener:interview.py:234] - Submitting answer for session cf261748-00fe-4701-b97e-2c700fbaf312
+[2026-06-25 14:49:42] INFO [candidate_screener:interview.py:234] - Submitting answer for session cf261748-00fe-4701-b97e-2c700fbaf312
+[2026-06-25 14:50:54] INFO [candidate_screener:interview.py:234] - Submitting answer for session cf261748-00fe-4701-b97e-2c700fbaf312
+[2026-06-25 14:52:23] INFO [candidate_screener:interview.py:234] - Submitting answer for session cf261748-00fe-4701-b97e-2c700fbaf312
+[2026-06-25 14:52:24] INFO [candidate_screener:interview.py:391] - Session cf261748-00fe-4701-b97e-2c700fbaf312 marked as completed.
+[2026-06-25 14:52:29] INFO [candidate_screener:interview.py:404] - Compiling summary for session cf261748-00fe-4701-b97e-2c700fbaf312
+[2026-06-25 14:52:30] INFO [candidate_screener:interview.py:531] - Saved evaluation report to database for session cf261748-00fe-4701-b97e-2c700fbaf312
+[2026-06-25 14:52:30] INFO [candidate_screener:interview.py:404] - Compiling summary for session cf261748-00fe-4701-b97e-2c700fbaf312
+[2026-06-25 14:52:30] INFO [candidate_screener:interview.py:409] - Found existing report in database, returning it directly.
+[2026-06-25 14:59:04] INFO [candidate_screener:interview.py:539] - Generating PDF report for session cf261748-00fe-4701-b97e-2c700fbaf312
+[2026-06-25 15:22:38] INFO [candidate_screener:interview.py:197] - Retrieving state for session cf261748-00fe-4701-b97e-2c700fbaf312
+[2026-06-25 15:22:38] INFO [candidate_screener:interview.py:197] - Retrieving state for session cf261748-00fe-4701-b97e-2c700fbaf312
+[2026-06-25 15:22:38] INFO [candidate_screener:interview.py:404] - Compiling summary for session cf261748-00fe-4701-b97e-2c700fbaf312
+[2026-06-25 15:22:38] INFO [candidate_screener:interview.py:409] - Found existing report in database, returning it directly.
+[2026-06-25 15:22:39] INFO [candidate_screener:interview.py:404] - Compiling summary for session cf261748-00fe-4701-b97e-2c700fbaf312
+[2026-06-25 15:22:39] INFO [candidate_screener:interview.py:409] - Found existing report in database, returning it directly.
+[2026-06-25 16:06:20] INFO [candidate_screener:models.py:11] - Groq client successfully initialized.
+[2026-06-25 16:07:39] INFO [candidate_screener:interview.py:36] - Received resume upload request: Srinivas_Resume.pdf
+[2026-06-25 16:07:39] INFO [candidate_screener:interview.py:49] - Saved resume to backend_uploads\bccbe986-d7bc-40f1-9565-988ee075d6c5.pdf
+[2026-06-25 16:07:39] INFO [candidate_screener:resume.py:76] - Sending resume text to Groq for parsing...
+[2026-06-25 16:07:40] INFO [candidate_screener:resume.py:91] - Successfully parsed resume using pypdf + Groq. Extracted name: Sriniv As B
+[2026-06-25 16:07:45] INFO [candidate_screener:interview.py:65] - Registering candidate: Sriniv As B
+[2026-06-25 16:07:45] INFO [candidate_screener:interview.py:72] - Registered candidate profile with ID 26891ac7-dafb-4cf6-9bf8-8c878d81a8ef
+[2026-06-25 16:07:45] INFO [candidate_screener:interview.py:83] - Starting interview session for candidate 26891ac7-dafb-4cf6-9bf8-8c878d81a8ef, role: full_stack
+[2026-06-25 16:07:46] INFO [candidate_screener:interview.py:179] - Interview session 08356230-45eb-4952-8cab-2f19664b9552 successfully created.
+[2026-06-25 16:07:46] INFO [candidate_screener:interview.py:197] - Retrieving state for session 08356230-45eb-4952-8cab-2f19664b9552
+[2026-06-25 16:07:46] INFO [candidate_screener:interview.py:197] - Retrieving state for session 08356230-45eb-4952-8cab-2f19664b9552
+[2026-06-25 16:08:27] INFO [candidate_screener:interview.py:234] - Submitting answer for session 08356230-45eb-4952-8cab-2f19664b9552
+[2026-06-25 16:10:58] INFO [candidate_screener:interview.py:234] - Submitting answer for session 08356230-45eb-4952-8cab-2f19664b9552
+[2026-06-25 16:11:16] INFO [candidate_screener:interview.py:234] - Submitting answer for session 08356230-45eb-4952-8cab-2f19664b9552
+[2026-06-25 16:11:38] INFO [candidate_screener:interview.py:234] - Submitting answer for session 08356230-45eb-4952-8cab-2f19664b9552
+[2026-06-25 16:11:50] INFO [candidate_screener:interview.py:234] - Submitting answer for session 08356230-45eb-4952-8cab-2f19664b9552
+[2026-06-25 16:11:51] INFO [candidate_screener:interview.py:391] - Session 08356230-45eb-4952-8cab-2f19664b9552 marked as completed.
+[2026-06-25 16:11:56] INFO [candidate_screener:interview.py:404] - Compiling summary for session 08356230-45eb-4952-8cab-2f19664b9552
+[2026-06-25 16:11:57] INFO [candidate_screener:interview.py:531] - Saved evaluation report to database for session 08356230-45eb-4952-8cab-2f19664b9552
+[2026-06-25 16:11:57] INFO [candidate_screener:interview.py:404] - Compiling summary for session 08356230-45eb-4952-8cab-2f19664b9552
+[2026-06-25 16:11:57] INFO [candidate_screener:interview.py:409] - Found existing report in database, returning it directly.
+[2026-06-25 16:12:32] INFO [candidate_screener:interview.py:36] - Received resume upload request: Srinivas_Resume.pdf
+[2026-06-25 16:12:32] INFO [candidate_screener:interview.py:49] - Saved resume to backend_uploads\8d018b09-3db3-42c6-b8be-49c359ac94da.pdf
+[2026-06-25 16:12:32] INFO [candidate_screener:resume.py:76] - Sending resume text to Groq for parsing...
+[2026-06-25 16:12:33] INFO [candidate_screener:resume.py:91] - Successfully parsed resume using pypdf + Groq. Extracted name: Sriniv As B
+[2026-06-25 16:12:43] INFO [candidate_screener:interview.py:65] - Registering candidate: Sriniv As B
+[2026-06-25 16:12:43] INFO [candidate_screener:interview.py:72] - Registered candidate profile with ID 70d2db49-a9a4-4734-83dc-09f48758fd63
+[2026-06-25 16:12:43] INFO [candidate_screener:interview.py:83] - Starting interview session for candidate 70d2db49-a9a4-4734-83dc-09f48758fd63, role: full_stack
+[2026-06-25 16:12:44] INFO [candidate_screener:interview.py:179] - Interview session dc7c3018-d34c-428f-98f1-9e90061b84ca successfully created.
+[2026-06-25 16:12:44] INFO [candidate_screener:interview.py:197] - Retrieving state for session dc7c3018-d34c-428f-98f1-9e90061b84ca
+[2026-06-25 16:12:44] INFO [candidate_screener:interview.py:197] - Retrieving state for session dc7c3018-d34c-428f-98f1-9e90061b84ca
